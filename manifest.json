@@ -1,7 +1,6 @@
 {
-  "package": "moyu_anki_overlay",
+  "package": "1829742558",
   "name": "Moyu Anki Overlay (摸鱼复习条)",
-  "mod": 0,
-  "conflicts": [],
+  "conflicts": ["moyu_anki_overlay"],
   "min_point_version": 250900
 }
