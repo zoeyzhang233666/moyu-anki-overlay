@@ -89,6 +89,10 @@ Install Anki, sign in to the same AnkiWeb account, and sync your decks, media, a
 
 The [release guide](docs/releasing.md) covers local packaging, automated checks, GitHub Releases, and how to update the existing AnkiWeb listing with the same file.
 
+## Acknowledgements
+
+Special thanks to [@Prologue23](https://github.com/Prologue23) for contributing MathJax support, enabling LaTeX formulas to render directly in the Moyu review overlay ([PR #1](https://github.com/zoeyzhang233666/moyu-anki-overlay/pull/1)).
+
 ## License and feedback
 
 You may modify and use this personal study tool. Please credit the source when redistributing it. For install, rendering, and input issues, include your Anki and operating system versions in a report. [GitHub Issues](https://github.com/zoeyzhang233666/moyu-anki-overlay/issues)

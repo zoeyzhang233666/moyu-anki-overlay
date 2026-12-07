@@ -89,6 +89,10 @@
 
 [开发者发布指南](docs/releasing.md#中文)说明本地打包、自动测试、GitHub Releases 和如何用同一安装包更新现有 AnkiWeb 编号。
 
+## 致谢
+
+特别感谢 [@Prologue23](https://github.com/Prologue23) 为摸鱼复习条贡献 MathJax 支持，让 LaTeX 公式能够直接在悬浮复习条中渲染显示（[PR #1](https://github.com/zoeyzhang233666/moyu-anki-overlay/pull/1)）。
+
 ## 许可与反馈
 
 个人学习工具，可自由修改使用。公开分发请保留来源说明。欢迎报告安装、公式渲染和键鼠操作问题，并附上 Anki 版本和系统版本。[GitHub Issues](https://github.com/zoeyzhang233666/moyu-anki-overlay/issues)
